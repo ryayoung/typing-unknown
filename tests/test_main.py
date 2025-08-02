@@ -10,4 +10,3 @@ def test_main():
     with pytest.raises(ValueError):
         if unknown_obj:  # pyright: ignore[reportGeneralTypeIssues]
             pass
-
